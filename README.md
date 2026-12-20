@@ -8,9 +8,9 @@ I work mostly in R and Python, with some MATLAB for neuroimaging and JavaScript 
 
 - **[llm-conversation-coding](https://github.com/christinahbr/llm-conversation-coding)**: An LLM prompt and Python pipeline for coding shared reality moments in conversation transcripts, including agreement, thought similarity, synchronous speech, and co-constructing ideas.
 - **[fnirs-pipeline-public](https://github.com/christinahbr/fnirs-pipeline-public)**: A MATLAB pipeline for preprocessing fNIRS data from NIRx systems, for single-subject and hyperscanning studies.
-- **[covid-clinician-information](https://github.com/christinahbr/covid-clinician-information)**: R analysis code for a national survey of more than 1,600 emergency physicians and nurses about where they turned for information early in the COVID-19 pandemic and how those sources related to adoption of new care practices. [Exploratory results](https://christinahbr.github.io/covid-clinician-information/).
+- **[covid-clinician-information](https://github.com/christinahbr/covid-clinician-information)**: R analysis code for a national survey of more than 1,600 emergency physicians and nurses about where they turned for information early in the COVID-19 pandemic and how those sources related to adoption of emerging care practices. [Exploratory results](https://christinahbr.github.io/covid-clinician-information/).
 - **[naive-realism-task](https://github.com/christinahbr/naive-realism-task)**: A reaction-time task built in PsychoPy with custom JavaScript, testing whether forming one interpretation of an ambiguous scene makes alternative interpretations harder to access, with [results from five studies](https://github.com/christinahbr/naive-realism-task/blob/main/docs/results.md).
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/christina-huber/)
+[Website](https://christinahbr.github.io/) · [LinkedIn](https://www.linkedin.com/in/christina-huber/)

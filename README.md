@@ -1,6 +1,6 @@
 # Christina Huber
 
-I'm a social psychologist finishing my Ph.D. at UCLA (expected early 2027), with a minor in quantitative psychology. I study how people build shared understanding with each other and with AI, using experiments, surveys, LLM-assisted annotation of conversations, and neuroimaging (fNIRS hyperscanning and fMRI). I've also worked on health services research at RAND.
+I'm a behavioral scientist finishing my Ph.D. in psychology at UCLA (expected early 2027), with training in social psychology, neuroscience, and quantitative methods. I study how people build shared understanding with each other and with AI, using experiments, surveys, LLM-assisted annotation of conversations, and neuroimaging (fNIRS hyperscanning and fMRI). I've also worked on health services research at RAND.
 
 I work mostly in R and Python, with some MATLAB for neuroimaging.
 

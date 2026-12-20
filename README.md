@@ -13,4 +13,4 @@ I work mostly in R and Python, with some MATLAB for neuroimaging and JavaScript 
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/christina-huber/) · [Google Scholar](https://scholar.google.com/citations?user=7BQt--UAAAAJ&hl=en)
+[LinkedIn](https://www.linkedin.com/in/christina-huber/)
